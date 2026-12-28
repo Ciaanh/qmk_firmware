@@ -1,0 +1,224 @@
+{
+  "name": "Antikythera Left",
+  "vendorId": "0xC1E0",
+  "productId": "0x0020",
+  "keycodes": ["qmk_lighting"],
+  "menus": [
+    {
+      "label": "Lighting",
+      "content": [
+        {
+          "label": "Backlight",
+          "content": [
+            {
+              "label": "Brightness",
+              "type": "range",
+              "options": [0, 255],
+              "content": ["id_qmk_rgb_matrix_brightness", 3, 1]
+            },
+            {
+              "label": "Effect",
+              "type": "dropdown",
+              "content": ["id_qmk_rgb_matrix_effect", 3, 2],
+              "options": [
+                ["All Off", 0],
+                ["SOLID_COLOR", 1],
+                ["BREATHING", 2],
+                ["CYCLE_ALL", 3],
+                ["CYCLE_LEFT_RIGHT", 4],
+                ["RAINBOW_MOVING_CHEVRON", 5],
+                ["CYCLE_OUT_IN", 6],
+                ["SOLID_REACTIVE_SIMPLE", 7],
+                ["SOLID_REACTIVE_WIDE", 8],
+                ["SOLID_REACTIVE_NEXUS", 9],
+                ["MULTISPLASH", 10],
+                ["CYBERPUNK", 11]
+              ]
+            },
+            {
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0",
+              "label": "Effect Speed",
+              "type": "range",
+              "options": [0, 255],
+              "content": ["id_qmk_rgb_matrix_effect_speed", 3, 3]
+            },
+            {
+              "showIf": "{id_qmk_rgb_matrix_effect} != 0",
+              "label": "Color",
+              "type": "color",
+              "content": ["id_qmk_rgb_matrix_color", 3, 4]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "rows": 5,
+    "cols": 6
+  },
+  "layouts": {
+    "keymap": [
+      [
+        {
+          "x": 3
+        },
+        "0,3"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 1
+        },
+        "0,1",
+        "0,2"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 4
+        },
+        "0,4"
+      ],
+      [
+        {
+          "y": -0.75
+        },
+        "0,0",
+        {
+          "x": 4
+        },
+        "0,5"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 3
+        },
+        "1,3"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 1
+        },
+        "1,1",
+        "1,2"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 4
+        },
+        "1,4",
+        {
+          "x": 1.5
+        },
+        "4,5\n\n\n\n\n\n\n\n\ne0"
+      ],
+      [
+        {
+          "y": -0.75
+        },
+        "1,0",
+        {
+          "x": 4
+        },
+        "1,5"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 3
+        },
+        "2,3"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 1
+        },
+        "2,1",
+        "2,2"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 4
+        },
+        "2,4"
+      ],
+      [
+        {
+          "y": -0.75
+        },
+        "2,0",
+        {
+          "x": 4
+        },
+        "2,5"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 3
+        },
+        "3,3",
+        {
+          "x": 5
+        },
+        "4,0"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 1
+        },
+        "3,1",
+        "3,2"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 4
+        },
+        "3,4"
+      ],
+      [
+        {
+          "y": -0.75
+        },
+        "3,0",
+        {
+          "x": 4
+        },
+        "3,5"
+      ],
+      [
+        {
+          "y": -0.75,
+          "x": 8
+        },
+        "4,1",
+        {
+          "x": 1
+        },
+        "4,3"
+      ],
+      [
+        {
+          "y": -0.5,
+          "x": 6.5
+        },
+        "4,4"
+      ],
+      [
+        {
+          "y": -0.5,
+          "x": 9
+        },
+        "4,2"
+      ]
+    ]
+  }
+}
