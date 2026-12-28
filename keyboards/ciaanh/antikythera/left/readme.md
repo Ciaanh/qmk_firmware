@@ -50,6 +50,12 @@ All 25 in full white draw about 270 mA, below the 500 mA of a USB port, so brigh
 SK6812MINI-E instead, set `rgb_matrix.max_brightness` to 175. The default WS2812 timings of QMK are within the limits of
 the SK6803MINI-E (p. 7).
 
+### Cyberpunk effect
+
+`rgb_matrix_kb.inc` adds `CYBERPUNK`, ported from `ciaanh/m1`: a yellow base with a diagonal cyan slash, twinkling stars, a
+dark wave and a ripple on each key press. It is the last effect of the cycle: from the default solid colour, hold the wheel
+click and Shift, then press X. Its `CP_*` values can be overridden in `config.h`.
+
 ## VIA
 
 The default keymap supports VIA, with four layers. Load `antikythera-left-via.json` in the Design tab of VIA.
