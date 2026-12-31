@@ -23,7 +23,7 @@
     "url": "https://github.com/Ciaanh/keyboards/tree/main/Kanagawa",
     "usb": {
         "device_version": "0.0.1",
-        "pid": "0x0010",
+        "pid": "0x0013",
         "vid": "0xC1E0"
     },
     "layouts": {

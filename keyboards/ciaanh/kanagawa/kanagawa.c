@@ -56,8 +56,8 @@ bool oled_task_kb(void) {
     oled_write_ln_P(led_state.caps_lock ? PSTR("CAPLOCK") : PSTR("       "), false);
 
 #    if defined(RGBLIGHT_ENABLE) || defined(RGB_MATRIX_ENABLE)
-    static char temp[20] = {0};
-    snprintf(temp, sizeof(temp) + 1, "M:%3dH:%3dS:%3dV:%3d", rgb_matrix_config.mode, rgb_matrix_config.hsv.h, rgb_matrix_config.hsv.s, rgb_matrix_config.hsv.v);
+    static char temp[21] = {0};
+    snprintf(temp, sizeof(temp), "M:%3dH:%3dS:%3dV:%3d", rgb_matrix_config.mode, rgb_matrix_config.hsv.h, rgb_matrix_config.hsv.s, rgb_matrix_config.hsv.v);
     oled_write_P(temp, false);
 #    endif
 

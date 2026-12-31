@@ -1,7 +1,7 @@
 {
     "name": "Kanagawa",
     "vendorId": "0xC1E0",
-    "productId": "0x0010",
+    "productId": "0x0013",
     "lighting": "none",
     "matrix": { "rows": 6, "cols": 14 },
     "layouts": {
