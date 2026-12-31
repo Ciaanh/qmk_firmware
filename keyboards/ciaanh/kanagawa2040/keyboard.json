@@ -139,7 +139,7 @@
     "url": "https://github.com/Ciaanh/keyboards/tree/main/Kanagawa",
     "usb": {
         "device_version": "2.0.0",
-        "pid": "0x0010",
+        "pid": "0x0012",
         "vid": "0xC1E0"
     },
     "ws2812": {
