@@ -59,4 +59,3 @@ click and Shift, then press X. Its `CP_*` values can be overridden in `config.h`
 ## VIA
 
 The default keymap supports VIA, with four layers. Load `antikythera-left-via.json` in the Design tab of VIA.
-
