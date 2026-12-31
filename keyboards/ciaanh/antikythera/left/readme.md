@@ -2,7 +2,7 @@
 
 *An open hardware one-hand pad: 24 keys, a clickable scroll wheel, and an optional thumb module with a D-pad and a thumb key*
 
-* Keyboard Maintainer: [Nicolas Fabre](https://github.com/Ciaanh)
+* Keyboard Maintainer: [Ciaanh](https://github.com/Ciaanh)
 * Hardware Supported: *Antikythera left hand boards (main, hub, thumb, D-pad), RP2040 Pro Micro 16MB USB-C (keycapsss KC10264)*
 * Hardware Availability: *open source files for the PCB and case available [here](https://github.com/Ciaanh/antikythera)*
 

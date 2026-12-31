@@ -5,7 +5,7 @@
 
 *A 75% keyboard with oled, rotary encoder and split spacebar for Raspberry Pico*
 
-* Keyboard Maintainer: [Nicolas Fabre](https://github.com/Ciaanh)
+* Keyboard Maintainer: [Ciaanh](https://github.com/Ciaanh)
 * Hardware Supported: *Kanagawa PCB rev 2.1, Raspberry Pico*
 * Hardware Availability: *open source files for the PCB and case available [here](https://github.com/Ciaanh/keyboards/tree/main/Kanagawa)*
 
